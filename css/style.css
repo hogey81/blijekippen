@@ -14,8 +14,8 @@ a:hover{color:var(--accent-2)}
 .demo{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:6px 12px}
 header.site{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .bar{max-width:1080px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.logo{font-family:var(--display);font-size:26px;font-weight:700;color:var(--ink);text-decoration:none;display:flex;gap:8px;align-items:center}
-.logo svg{width:34px;height:34px}
+.logo{font-family:var(--display);font-size:30px;font-weight:700;color:var(--ink);text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo svg{width:60px;height:60px}
 nav.main ul{display:flex;gap:4px 18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 nav.main a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15.5px;padding:6px 2px;border-bottom:2px solid transparent}
 nav.main a:hover,nav.main a[aria-current="page"]{border-bottom-color:var(--accent)}
