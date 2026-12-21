@@ -137,3 +137,4 @@ ul.deeper a:hover{border-color:var(--accent)}
 .heroimg{min-width:0}
 .heroimg img{display:block}
 .pick{grid-template-columns:1fr}
+.host{display:block;margin-top:6px}
